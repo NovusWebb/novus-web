@@ -1,0 +1,10 @@
+Subdominio: novusweb
+Google Fonts: 'Space Grotesk' (Títulos) + 'Inter' (Cuerpo)
+Paleta HEX Fondo: #0F0F11 (Gris Grafito Profundo)
+Paleta HEX Superficie: #1A1A1ED9 (Gris Acero Glassmorphism)
+Paleta HEX Acento: #E2E8F0 (Plata Minimalista / Gris Claro)
+Paleta HEX Texto: #FAFAFA (Blanco Suave) y #A1A1AA (Gris Neutro)
+Estructura 1: Splash Screen (1.2s) con logotipo SVG de la imagen adjunta
+Estructura 2: Hero inmersivo con H1 fluido clamp, subtítulo y CTA WhatsApp (3534000000)
+Estructura 3: Servicios de diseño web, portafolio minimalist y sección Villa María
+Estructura 4: Barra de navegación, footer y botón flotante con el logotipo oficial

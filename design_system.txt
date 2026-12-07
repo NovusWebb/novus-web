@@ -1,0 +1,22 @@
+[AURA CAFÉ - DESIGN SYSTEM]
+
+1. PALETA DE COLORES SOFISTICADOS (HEX)
+- Fondo: #120D0A (Espresso Oscuro / Profundo)
+- Superficie: #1D1510 (Crema Tostada / Glassmorphism)
+- Acento Primario: #D4A373 (Dorado Caramelo)
+- Acento Secundario: #C86D51 (Terracota Cálido)
+- Texto / Acento Neutro: #F5EFE6 (Crema Marfil)
+
+2. TIPOGRAFÍA DE LUJO (GOOGLE FONTS)
+- Títulos: 'Syne' (700, 800) - Estética editorial de franquicia internacional de alta gama.
+- Cuerpo & UI: 'Plus Jakarta Sans' (400, 500, 600) - Lectura limpia, moderna y sofisticada.
+
+3. ESTRUCTURA DE 5 SECCIONES DE ALTA CONVERSIÓN
+- Sección 1: Hero Editorial inmersivo con tipografía gigante semitransparente detrás ('ESPRESSO', 'ARTISAN', 'CRAFT') y parallax suave al deslizar.
+- Sección 2: Especialidades & Bakery (Tarjetas glassmorphic con ilustraciones vectoriales SVG minimalistas y fotografía gourmet en alta definición).
+- Sección 3: Storytelling de Origen & Tueste Artesanal.
+- Sección 4: Interacción Estrella - Personalizador de Bebida & Bakery en Modal Interactiva.
+- Sección 5: Experiencia & Contacto (Ubicación en Villa María, Córdoba, horarios y barra inferior flotante con carrito y envío directo por WhatsApp).
+
+4. INTERACCIÓN ESTRELLA: PERSONALIZADOR INTERACTIVO DE BEBIDA & BAKERY
+- Modal interactiva en tiempo real donde el cliente selecciona el tamaño de taza (S / M / L), tipo de leche (Almendras, Avena, Entera, Deslactosada) y toppings artesanales, con cálculo dinámico del precio total en pesos argentinos ($) y generación de orden automática optimizada para WhatsApp (3534000000).
